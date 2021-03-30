@@ -61,8 +61,7 @@ Now we can PR to units_converter repo.
 
 ## Enable the new units in Converter NOW
 
-The hard work is finally done, now let's add this units to Converter NOW
-The first thing we have to do is translate the unit to all the available languages (I usually use wikipedia for translation with the page of the unit of different languages). Let's edit all the app_xx.arb file (make sure the key is the same for each translation and follows the [camelCase](https://en.wikipedia.org/wiki/Camel_case) format). For example for app_en.arb:
+The hard work is finally done, now let's add this units to Converter NOW. The first thing we have to do is translate the unit to all the available languages (I usually use wikipedia for translation with the page of the unit of different languages). Let's edit all the app_xx.arb file (make sure the key is the same for each translation and follows the [camelCase](https://en.wikipedia.org/wiki/Camel_case) format). For example for app_en.arb:
 ```json
 "grams": "Grams",
 //...
