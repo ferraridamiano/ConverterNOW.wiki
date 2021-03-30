@@ -1,5 +1,7 @@
 Converter NOW uses a [units_converter](https://github.com/ferraridamiano/units_converter) package to convert units. So the first things is to submit a new PR to that repo. Then you have to enable your unit in Converter NOW, which is pretty easy.
 
+## Add units to units_converter package
+
 Let's add a couple of new units (troy ounce and pennyweight) together:
 In units_converter I first have to figure out to what property my unit belong. Is it a length unit, a force unit, an energy unit,..? In our case this two units belongs to mass property. Ounce you have figured out the property we have to add the unit to the enum of the property. Our unit has a symbol? if yes we have to add it, otherwise you can avoid to insert it.
 Let's add our units to MASS enum:
@@ -56,6 +58,9 @@ The output is:
 10 troy ounces = 200.0
 ```
 Now we can PR to units_converter repo.
+
+## Enable the new units in Converter NOW
+
 The hard work is finally done, now let's add this units to Converter NOW
 The first thing we have to do is translate the unit to all the available languages (I usually use wikipedia for translation with the page of the unit of different languages). Let's edit all the app_xx.arb file (make sure the key is the same for each translation and follows the [camelCase](https://en.wikipedia.org/wiki/Camel_case) format). For example for app_en.arb:
 ```json
