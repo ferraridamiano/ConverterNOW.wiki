@@ -68,6 +68,7 @@ The hard work is finally done, now let's add this units to Converter NOW. The fi
 "pennyweights": "Pennyweights",
 "troyOunces": "Troy ounces", //Make sure each line ends with a comma
 ```
+Note: for currencies translations you can use the currencies names written [here](https://github.com/umpirsky/currency-list)
 Next thing to do is to link the translation to the units of the other package. To do it we need to add 2 line of code to PropertyUnitList.dart file:
 ```dart
 unitUiList.add(UnitUi(MASS.pennyweights, AppLocalizations.of(context).pennyweights, basePath + 'mass.png', PROPERTYX.MASS));
