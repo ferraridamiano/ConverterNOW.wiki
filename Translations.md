@@ -10,10 +10,11 @@ In the following I will describe you the step you should do in order to submit a
 9. Spanish (credits: @n-berenice)
 10. Croatian (credits: @milotype)
 11. Indonesian (credits: @the7thNightmare)
-12. Japanese (credits: 匿名)
+12. Japanese (credits: 匿名, @syu-pf-ssy)
 13. Arabic (credits: @omer358)
 14. Polish (credits: @rehork)
 15. Dutch (credits: @David-git-code)
+16. Chinese (credits: @syu-pf-ssy)
 
 There are two type of contributions you can do: translate just the app, or also the store pages. Feel free to translate one or the other or both.
 
