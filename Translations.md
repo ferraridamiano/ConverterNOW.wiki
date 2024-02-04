@@ -16,7 +16,7 @@ In the following I will describe you the step you should do in order to submit a
 15. Dutch (credits: @David-git-code)
 16. Chinese (credits: @syu-pf-ssy)
 17. Chinese (traditional) (credits: @plum7x)
-18. Catalan (credits: catalan: @pereorga)
+18. Catalan (credits: @pereorga)
 
 There are two type of contributions you can do: translate just the app, or also the store pages. Feel free to translate one or the other or both.
 
