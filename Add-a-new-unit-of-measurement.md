@@ -1,9 +1,9 @@
-Converter NOW uses a [units_converter](https://github.com/ferraridamiano/units_converter) package to convert units. So the first things is to submit a new PR to that repo. Then you have to enable your unit in Converter NOW, which is pretty easy.
+Converter NOW uses [`units_converter`](https://github.com/ferraridamiano/units_converter) to convert units. So the first things is to submit a new PR to that repo. Then you have to link your unit in Converter NOW, which is pretty easy.
 
-## Add units to units_converter package
+## Add units to `units_converter` package
 
 Let's add a couple of new units (troy ounce and pennyweight) together:
-In units_converter I first have to figure out to what property my unit belong. Is it a length unit, a force unit, an energy unit,..? In our case this two units belongs to mass property. Ounce you have figured out the property we have to add the unit to the enum of the property. Our unit has a symbol? if yes we have to add it, otherwise you can avoid to insert it.
+In `units_converter` I first have to figure out to what property my unit belong. Is it a length unit, a force unit, an energy unit, ...? In our case this two units belongs to mass property. Ounce you have figured out the property we have to add the unit to the enum of the property. Does the new unit have a symbol? if yes we have to add it, otherwise you can avoid to insert it.
 Let's add our units to MASS enum:
 ```dart
 enum MASS {
@@ -47,26 +47,21 @@ Unit get troy_ounces => getUnit(MASS.troy_ounces);
 
 ⚠️ Tests are missing
 
-Now we can PR to units_converter repo.
+Now we can PR to `units_converter` repo.
 
-## Enable the new units in Converter NOW
+## Add the new units to Converter NOW
 
-The hard work is finally done, now let's add this units to Converter NOW. The first thing we have to do is translate the unit to all the available languages (I usually use wikipedia for translation with the page of the unit of different languages). Let's edit all the app_xx.arb file (make sure the key is the same for each translation and follows the [camelCase](https://en.wikipedia.org/wiki/Camel_case) format). For example for app_en.arb:
+The hard work is finally done, now let's add this units to Converter NOW. The first thing we have to do is translate the unit to all the available languages (you can leave the english translation to the languages that you don't know and mark the translation as untranslated). Let's edit all the app_xx.arb file (make sure the key is the same for each translation and follows the [camelCase](https://en.wikipedia.org/wiki/Camel_case) format). For example for app_en.arb:
 ```json
 "grams": "Grams",
-//...
+
 "pennyweights": "Pennyweights",
-"troyOunces": "Troy ounces", //Make sure each line ends with a comma
+"troyOunces": "Troy ounces",
 ```
 Note: for currencies translations you can use the currencies names written [here](https://github.com/umpirsky/currency-list).
 
-⚠️ Add note about unsure translation
+Next we have to define its default position in the app, you can do it by editing `default_order.dart`. Finally we have to link the translation to the units. To do it we just need to edit `property_unit_maps.dart`. These two changes are really intuitive. And we are done! Let's compile the app and test if everything is ok and then create a PR with your commit!
 
-Next thing to do is to link the translation to the units of the other package. To do it we need to add 2 line of code to PropertyUnitList.dart file:
-```dart
-UnitUi(MASS.pennyweights, l10n.pennyweights, basePath + 'mass.png', PROPERTYX.MASS),
-UnitUi(MASS.troy_ounces, l10n.troyOunces, basePath + 'mass.png', PROPERTYX.MASS),
-```
-And we are done! Let's compile the app and test if everything is ok and then let's PR this commit!
+Take a look to [this commit](https://github.com/ferraridamiano/ConverterNOW/commit/133d4294828a08e87d8e7f233f884a9055bb7fe8) where I added a couple of new units
 
 Thanks for your contribution! 💚
