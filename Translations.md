@@ -23,7 +23,7 @@ In the following I will describe you the step you should do in order to submit a
 There are two type of contributions you can do: translate just the app, or also the store pages. Feel free to translate one or the other or both.
 
 ## Translate the app strings
-In [`packages/translations/lib/l10n`](https://github.com/ferraridamiano/ConverterNOW/tree/master/packages/translations/lib/l10n) you can find the translations. If you want to add a new language create a new file in the same folder. The name of the file must be `app_xx.arb`, where xx corresponds to the [ISO code of the language](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). I suggest you to copy the `app_en.arb` file and translate all the strings to your language. If the translation of some strings is the same as in english it's not necessary to translate them.
+In [`packages/translations/lib/l10n`](https://github.com/ferraridamiano/ConverterNOW/tree/master/packages/translations/lib/l10n) you can find the translations. If you want to add a new language create a new file in the same folder. The name of the file must be `app_xx.arb`, where xx corresponds to the [ISO code of the language](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). I suggest you to copy the `app_en.arb` file and translate all the strings to your language.
 
 Then, in [`lib/models/app_model.dart`](https://github.com/ferraridamiano/ConverterNOW/blob/67ea78913a60ed7e976c60cbb60615b431001b74/lib/models/app_model.dart#L26) add your language to `mapLocale` variable (please use the alphabetical order). You have to put the ISO language code and the name of the language already translated in your language. E.g. it's written "Español" and not "Spanish".
 
